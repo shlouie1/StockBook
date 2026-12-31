@@ -13,7 +13,11 @@ target/
 *.iml
 *.ipr
 *.properties
-secrets.properties
+.env
+output.json
+*.env
+ini.env
+
 
 ### Eclipse ###
 .apt_generated
@@ -23,6 +27,7 @@ secrets.properties
 .settings
 .springBeans
 .sts4-cache
+.gz
 
 ### NetBeans ###
 /nbproject/private/

@@ -1,3 +1,27 @@
 logging:
   file:
     name: "logs.txt"
+
+
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USER}
+    password: ${DATABASE_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  config:
+    import: optional:file:./ini.env
+
+  application:
+    name: Bootstrap Spring Boot
+
+  thymeleaf:
+    cache: false
+    enabled: true
+    prefix: classpath:/templates/
+    suffix: .html
+    check-template-location: false
